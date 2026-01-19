@@ -38,6 +38,11 @@ export default function LandingPage() {
       handle: "@mcdonalds",
       url: "https://www.instagram.com/mcdonalds",
     },
+    {
+      label: "Wells Fargo",
+      handle: "@wellsfargo",
+      url: "https://www.instagram.com/wellsfargo",
+    },
   ];
 
   // BACKGROUND VIDEO ROTATION (HOME MODE)
